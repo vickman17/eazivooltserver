@@ -1,0 +1,16 @@
+node_modules/
+.env
+uploads/
+*.log
+.DS_Store
+
+# Local MongoDB (downloaded binary + data dirs)
+.mongodb-bin/
+.mongodb-data/
+.mongodb/
+
+# Test scratch files
+test-*.cjs
+test-*.js
+test-image.png
+download-mongo.mjs
