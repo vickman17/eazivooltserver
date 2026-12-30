@@ -8,6 +8,7 @@ uploads/
 .mongodb-bin/
 .mongodb-data/
 .mongodb/
+.mongodb-cache/
 
 # Test scratch files
 test-*.cjs
